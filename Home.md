@@ -48,3 +48,4 @@ ServerProperties {
 ```
 With `YADSSerializer.deserialize(file)` you'll get List with one element - object of your class.
 Or you can avoid explicit import stating in config file with supplying it to the serializer as in `YADSSerializer.deserialize(al("your.package.name"), file)`
+Pay attention that serializer will perfectly deserialize all data and sub-data and will create objects of needed types.
