@@ -25,6 +25,7 @@ You must always supply single or double quotes. You have much simpler than "\" s
 
 ##Use as data ".properties" file
 For example you have next java class which you want to init with data:
+TODO example with complex child data
 ```
 public class ServerProperties {
   public int port;
