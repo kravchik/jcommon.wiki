@@ -6,7 +6,7 @@ It is heavily used in [GglslAnalyzer](https://github.com/kravchik/senjin/tree/ma
 
 [sources](https://github.com/kravchik/jcommon/tree/master/src/main/java/yk/jcommon/match2)
 
-Example pattern from that matches usage of field of some object as arg for method. 
+Example pattern that matches usage of field of some object as arg for method. 
 
 ```java
     Object G_FIELD_AS_ARG_PATTERN = stairs(
