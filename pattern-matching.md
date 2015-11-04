@@ -62,7 +62,7 @@ fixed ARG_INDEX:
 {ARG_INDEX=0, METHOD_NAME=bar, OBJ_NAME=vecA, FIELD_NAME=x}
 ```
 
-More simple example with just java array:
+Simpler example with just java array:
 ```java
 Vec3f[] vv = new Vec3f[]{new Vec3f(0, 0, 0), new Vec3f(1, 1, 1)};
 System.out.println(match(vv, i(p("x", var("X_VALUE")))));
