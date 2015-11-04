@@ -1,7 +1,11 @@
 Pattern matching for AST analysis
 
-Example pattern from [senjin/gglsl](https://github.com/kravchik/senjin) that matches usage of field of some object as arg for method. It has heavy usage in [GglslAnalyzer](https://github.com/kravchik/senjin/tree/master/src/main/java/yk/senjin/shaders/gshader/analyzis/GglslAnalyzer.java)
-```
+It is heavily used in [GglslAnalyzer](https://github.com/kravchik/senjin/tree/master/src/main/java/yk/senjin/shaders/gshader/analyzis/GglslAnalyzer.java) from [senjin/gglsl](https://github.com/kravchik/senjin) (shaders in Groovy + Java)
+
+
+Example pattern from that matches usage of field of some object as arg for method. 
+
+```java
     Object G_FIELD_AS_ARG_PATTERN = stairs(
             deeper(G_BODY_ACCESSORS),
             p(MethodCallExpression.class,
