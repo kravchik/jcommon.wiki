@@ -24,3 +24,16 @@ Example pattern from that matches usage of field of some object as arg for metho
                     "getProperty", p("value", var("FIELD_NAME"))));
 ```
 
+##mvn artifact
+```xml
+<repository>
+   <id>yk.jcommon</id>
+   <url>https://github.com/kravchik/mvn-repo/raw/master</url>
+</repository>
+
+<dependency>
+    <groupId>yk</groupId>
+    <artifactId>jcommon</artifactId>
+    <version>0.118-SNAPSHOT</version>
+</dependency>
+```
