@@ -2,7 +2,7 @@
 
 It is heavily used in [GglslAnalyzer](https://github.com/kravchik/senjin/tree/master/src/main/java/yk/senjin/shaders/gshader/analyzis/GglslAnalyzer.java) from [senjin/gglsl](https://github.com/kravchik/senjin) (shaders in Groovy + Java)
 
-(more on habrahabr...)
+[more on habrahabr (in russian)](http://habrahabr.ru/post/270173/)
 
 [sources](https://github.com/kravchik/jcommon/tree/master/src/main/java/yk/jcommon/match2)
 
