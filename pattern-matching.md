@@ -21,20 +21,20 @@ Example pattern that matches usage of field of some object as arg for method.
                             "variable", var("OBJ_NAME")),
                     "getProperty", p("value", var("FIELD_NAME"))));
 ```
-Let's try it in this Groovy code:
+Let's try to analyze this Groovy code:
 ```groovy
 public void foo(Vec3f vecA, Vec3f vecB) {
    bar(vecA.x, vecA.y)
    bar(vecA.x, vecB.x)
 }
 ```
-Parsing:
+Parsing as usual with Groovy ASTBuilder:
 ```java
 String src = IO.readFile("src/main/java/yk/senjin/shaders/gshader/analysis/HabraExample.groovy");
 //parse kotlin file
 Object node = new AstBuilder().buildFromString(CompilePhase.INSTRUCTION_SELECTION, src);
 ```
-Requesting:
+Matching:
 ```java
 //select method "foo"
 for (YMap<String, Object> m : match(node, stairs(deeper(G_METHOD_ACCESSORS), var("method"), p(MethodNode.class, "name"), "foo"))) {
