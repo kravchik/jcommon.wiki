@@ -3,7 +3,7 @@ Yuri's Abstract Data Syntax (or Yet Another if you prefer)
 
 ## Use as text ".properties" file
 ```
-YES = 'Yes'
+YES = Yes
 NO = 'No'
 LONG_MULTILINE_TEXT = 'Hello!
 Multi-line world!'
@@ -21,7 +21,7 @@ Multi-line world!'
 ```
 Parsing: `YADSSerializer.deserialize(file)` gives List with one element - Map with keys and values.
 
-You must always supply single or double quotes. You have much simpler than "\" syntax for multiple lines.
+`Quotes can be omitted for single words`
 
 ## Use as data ".properties" file
 For example, you have next java class which you want to init with data:
