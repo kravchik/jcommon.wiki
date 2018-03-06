@@ -1,5 +1,5 @@
 # YADS
-Yuri's Abstract Data Syntax (of Yet Another if you prefer)
+Yuri's Abstract Data Syntax (or Yet Another if you prefer)
 
 ## Use as text ".properties" file
 ```
@@ -10,7 +10,7 @@ Multi-line world!'
 ```
 Parsing: `YADSSerializer.deserializeMap(file)` gives Map with keys YES, NO, LONG_MULTILINE_TEXT and corresponding values.
 
-Slightly other syntax:
+Slightly another syntax:
 ```
 {
   YES = 'Yes'
@@ -24,7 +24,7 @@ Parsing: `YADSSerializer.deserialize(file)` gives List with one element - Map wi
 You must always supply single or double quotes. You have much simpler than "\" syntax for multiple lines.
 
 ## Use as data ".properties" file
-For example you have next java class which you want to init with data:
+For example, you have next java class which you want to init with data:
 TODO example with complex child data
 ```
 public class ServerProperties {
@@ -48,5 +48,5 @@ ServerProperties {
 }
 ```
 With `YADSSerializer.deserialize(file)` you'll get List with one element - object of your class.
-Or you can avoid explicit import stating in config file with supplying it to the serializer as in `YADSSerializer.deserialize(al("your.package.name"), file)`
+Or you can avoid explicit import stating in a config file by supplying it to the serializer as in `YADSSerializer.deserialize(al("your.package.name"), file)`
 Pay attention that serializer will perfectly deserialize all data and sub-data and will create objects of needed types.
