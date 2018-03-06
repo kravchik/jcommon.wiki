@@ -1,7 +1,7 @@
-#YADS
+# YADS
 Yuri's Abstract Data Syntax (of Yet Another if you prefer)
 
-##Use as text ".properties" file
+## Use as text ".properties" file
 ```
 YES = 'Yes'
 NO = 'No'
@@ -23,7 +23,7 @@ Parsing: `YADSSerializer.deserialize(file)` gives List with one element - Map wi
 
 You must always supply single or double quotes. You have much simpler than "\" syntax for multiple lines.
 
-##Use as data ".properties" file
+## Use as data ".properties" file
 For example you have next java class which you want to init with data:
 TODO example with complex child data
 ```
