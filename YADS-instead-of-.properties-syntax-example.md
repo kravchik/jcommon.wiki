@@ -37,7 +37,7 @@ Corresponding .yads file:
 port = 8080
 address = 'http://localhost'
 ```
-With `YADSSerializer.deserializeClass(ServerProperties.class, file)` you'll get object of your class.
+With `YADSSerializer.deserializeClassBody(ServerProperties.class, file)` you'll get object of your class.
 
 You can also use next approach:
 ```
