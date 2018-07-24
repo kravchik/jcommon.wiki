@@ -73,18 +73,3 @@ Console output:
 [{X_VALUE=0.0}, {X_VALUE=1.0}]
 [{OBJ_INDEX=0, X_VALUE=0.0}, {OBJ_INDEX=1, X_VALUE=1.0}]
 ```
-
-
-##mvn artifact
-```xml
-<repository>
-   <id>yk.jcommon</id>
-   <url>https://github.com/kravchik/mvn-repo/raw/master</url>
-</repository>
-
-<dependency>
-    <groupId>yk</groupId>
-    <artifactId>jcommon</artifactId>
-    <version>0.118-SNAPSHOT</version>
-</dependency>
-```
